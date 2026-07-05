@@ -1,0 +1,17 @@
+{
+  "name": "@clayos/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@clayos/core": "file:../../packages/core",
+    "@hono/node-server": "^1.19.6",
+    "hono": "^4.10.7"
+  }
+}
